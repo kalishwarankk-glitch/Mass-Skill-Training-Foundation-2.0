@@ -1,0 +1,201 @@
+{
+  "branches": [
+    {
+      "id": "mass-skill",
+      "name": "Mass Skill Training Foundation",
+      "tagline": "Empowering Skills, Building Futures",
+      "description": "Central Government approved skill training programs designed to provide hands-on, industry-ready skills for a brighter career.",
+      "image": "images/skill-training.png",
+      "courses": [
+        {
+          "id": "beauty-care",
+          "title": "Beauty Care, Embroidery & Aari Art",
+          "duration": "6 Months – 1 Year",
+          "eligibility": "8th Pass to 12th Pass Students",
+          "description": "Master the art of beauty care, traditional embroidery, and the exquisite Aari work. This comprehensive course covers skincare, hairstyling, bridal makeup, fabric embroidery techniques, and the intricate Aari art form that is highly valued in the fashion industry.",
+          "careers": [
+            "Beauty Salon Owner",
+            "Freelance Makeup Artist",
+            "Bridal Stylist",
+            "Embroidery Designer",
+            "Aari Work Specialist",
+            "Fashion Industry Professional"
+          ],
+          "icon": "✨"
+        },
+        {
+          "id": "catering-tech",
+          "title": "Catering Technology",
+          "duration": "6 Months – 1 Year",
+          "eligibility": "10th Pass to 12th Pass Students",
+          "description": "Learn the fundamentals and advanced techniques of food preparation, presentation, and catering management. This course includes professional cooking, food safety, menu planning, and event catering management.",
+          "careers": [
+            "Chef / Cook",
+            "Catering Manager",
+            "Hotel Industry Professional",
+            "Restaurant Owner",
+            "Food Service Supervisor",
+            "Event Catering Specialist"
+          ],
+          "icon": "🍽️"
+        },
+        {
+          "id": "bakery",
+          "title": "Bakery Training",
+          "duration": "3 Months – 6 Months",
+          "eligibility": "8th Pass to 12th Pass Students",
+          "description": "Hands-on bakery training covering bread making, pastries, cakes, cookies, and confectionery. Learn commercial baking techniques, recipe development, and bakery management skills for starting your own business.",
+          "careers": [
+            "Baker / Pastry Chef",
+            "Bakery Owner",
+            "Confectionery Specialist",
+            "Cake Designer",
+            "Hotel Bakery Professional",
+            "Home-based Bakery Entrepreneur"
+          ],
+          "icon": "🧁"
+        }
+      ]
+    },
+    {
+      "id": "mass-medical",
+      "name": "Mass Institute of Medical Sciences",
+      "tagline": "Excellence in Healthcare Education",
+      "description": "Offering comprehensive diploma programs in medical sciences with state-of-the-art lab facilities, experienced faculty, and 100% placement assistance.",
+      "image": "images/medical-lab.png",
+      "courses": [
+        {
+          "id": "nursing-assistant",
+          "title": "Diploma Nursing Assistant",
+          "duration": "2 Years",
+          "eligibility": "10th to 12th Pass Students",
+          "description": "A comprehensive program training students in patient care, vital signs monitoring, medication administration assistance, infection control, and basic nursing procedures. Includes extensive clinical rotations in partner hospitals.",
+          "careers": [
+            "Hospital Nursing Assistant",
+            "Home Healthcare Aide",
+            "Clinic Support Staff",
+            "Rehabilitation Center Assistant",
+            "Community Health Worker",
+            "Elderly Care Professional"
+          ],
+          "icon": "🏥"
+        },
+        {
+          "id": "ot-technology",
+          "title": "Diploma in Operation Theatre Technology (O.T)",
+          "duration": "2 Years",
+          "eligibility": "10th to 12th Pass Students (Science preferred)",
+          "description": "Train to become a skilled Operation Theatre Technologist. Learn surgical instrument handling, sterilization procedures, pre and post-operative care, anaesthesia assistance, and operation theatre management with hands-on practical training.",
+          "careers": [
+            "O.T. Technician",
+            "Surgical Assistant",
+            "Hospital O.T. Staff",
+            "Sterilization Technician",
+            "Multi-specialty Hospital Professional",
+            "Trauma Center Technologist"
+          ],
+          "icon": "⚕️"
+        },
+        {
+          "id": "lab-technician",
+          "title": "Lab Technician – DMLT",
+          "duration": "2 Years",
+          "eligibility": "10th to 12th Pass Students (Science preferred)",
+          "description": "Diploma in Medical Laboratory Technology covering pathology, microbiology, biochemistry, haematology, and clinical laboratory practices. Extensive hands-on training in modern laboratory equipment and diagnostic techniques.",
+          "careers": [
+            "Medical Lab Technician",
+            "Pathology Lab Assistant",
+            "Hospital Lab Technologist",
+            "Diagnostic Center Professional",
+            "Research Lab Assistant",
+            "Blood Bank Technician"
+          ],
+          "icon": "🔬"
+        },
+        {
+          "id": "pharmacy-assistant",
+          "title": "Diploma in Pharmacy Assistant",
+          "duration": "2 Years",
+          "eligibility": "10th to 12th Pass Students",
+          "description": "Comprehensive pharmacy assistant training covering drug dispensing, pharmaceutical calculations, inventory management, pharmacology basics, prescription reading, and customer communication. Includes practical training in hospital and retail pharmacy settings.",
+          "careers": [
+            "Pharmacy Assistant",
+            "Hospital Pharmacist Aide",
+            "Medical Store Manager",
+            "Pharmaceutical Sales Representative",
+            "Drug Store Owner",
+            "Healthcare Industry Professional"
+          ],
+          "icon": "💊"
+        },
+        {
+          "id": "gda",
+          "title": "General Duty Assistant – GDA",
+          "duration": "2 Years",
+          "eligibility": "10th to 12th Pass Students",
+          "description": "Train as a General Duty Assistant for hospitals and healthcare facilities. Learn patient handling, basic first aid, wheel-chair management, bed-making, vital signs monitoring, and hospital housekeeping. Ideal for those passionate about serving patients.",
+          "careers": [
+            "Hospital GDA",
+            "Healthcare Facility Assistant",
+            "Patient Care Associate",
+            "Home Health Aide",
+            "Nursing Home Attendant",
+            "Clinical Support Staff"
+          ],
+          "icon": "❤️"
+        }
+      ]
+    }
+  ],
+  "institute": {
+    "name": "MASS SKILL TRAINING FOUNDATION & MASS INSTITUTE OF MEDICAL SCIENCES",
+    "shortName": "MASS Institute",
+    "tagline": "Empowering Futures Through Quality Education & Skill Development",
+    "phones": ["90252 49412", "90924 96152"],
+    "address": {
+      "line1": "3/351, Mariyamman Kovil Backside",
+      "line2": "South Palpannaichery",
+      "city": "Nagapattinam",
+      "pin": "611 003",
+      "state": "Tamil Nadu",
+      "full": "3/351, Mariyamman Kovil Backside, South Palpannaichery, Nagapattinam – 611 003, Tamil Nadu"
+    },
+    "approvals": [
+      "Central Government Approved",
+      "Recognized Training Programs",
+      "Industry-Standard Curriculum"
+    ],
+    "highlights": [
+      {
+        "icon": "🏛️",
+        "title": "Central Govt. Approved",
+        "description": "All our programs are approved by the Central Government, ensuring nationally recognized certifications."
+      },
+      {
+        "icon": "🎯",
+        "title": "Job-Oriented Coaching",
+        "description": "Our curriculum is designed with industry inputs, focusing on practical skills employers demand."
+      },
+      {
+        "icon": "🔬",
+        "title": "Practical Lab Training",
+        "description": "State-of-the-art laboratories and hands-on training for real-world experience."
+      },
+      {
+        "icon": "💼",
+        "title": "100% Placement Assistance",
+        "description": "Dedicated placement cell ensuring every student gets the right career opportunities."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Safe Environment",
+        "description": "Secure campus with CCTV surveillance and a nurturing environment for all students."
+      },
+      {
+        "icon": "⭐",
+        "title": "Experienced Faculty",
+        "description": "Learn from industry experts and experienced professionals with years of teaching experience."
+      }
+    ]
+  }
+}

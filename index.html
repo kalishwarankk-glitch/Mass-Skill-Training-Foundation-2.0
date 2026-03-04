@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MASS Skill Training Foundation & MASS Institute of Medical Sciences – Central Government approved, job-oriented skill training and medical diploma courses in Nagapattinam, Tamil Nadu. 100% placement assistance.">
+  <meta name="keywords" content="mass skill training, mass institute medical sciences, nursing assistant, DMLT, OT technology, pharmacy assistant, nagapattinam, diploma courses, skill development">
+  <meta name="author" content="MASS Institute">
+  <title>MASS Skill Training Foundation & MASS Institute of Medical Sciences | Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+
+  <!-- ═══════════════════ HEADER ═══════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/logo.png" alt="MASS Institute Logo">
+        <div class="header__logo-text">
+          <span class="header__logo-name">MASS Institute</span>
+          <span class="header__logo-sub">Skill Training & Medical Sciences</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link active">Home</a>
+        <a href="courses.html" class="nav__link">Courses</a>
+        <a href="about.html" class="nav__link">About Us</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <button class="btn btn--primary btn--sm nav__cta" onclick="openRegistration()">Apply Now</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-image">
+      <img src="images/hero-campus.png" alt="Campus">
+    </div>
+    <div class="hero__particles" aria-hidden="true"></div>
+    <div class="hero__shapes" aria-hidden="true">
+      <div class="hero__shape"></div>
+      <div class="hero__shape"></div>
+      <div class="hero__shape"></div>
+    </div>
+
+    <div class="container hero__content">
+      <img src="images/logo.png" alt="MASS Institute Logo" class="hero__logo">
+
+      <h1 class="hero__institute-name">
+        MASS Skill Training Foundation
+        <span>&amp; MASS Institute of Medical Sciences</span>
+      </h1>
+
+      <p class="hero__tagline">Empowering Futures Through Quality Education &amp; Skill Development</p>
+
+      <div class="hero__branches">
+        <div class="hero__branch-card">
+          <div class="hero__branch-icon">🎓</div>
+          <h2 class="hero__branch-name">Mass Skill Training Foundation</h2>
+          <p class="hero__branch-desc">Central Govt. approved skill training programs – Beauty Care, Catering Technology, Bakery Training &amp; more.</p>
+          <a href="courses.html" class="btn btn--outline btn--sm">View Courses →</a>
+        </div>
+        <div class="hero__branch-card">
+          <div class="hero__branch-icon">⚕️</div>
+          <h2 class="hero__branch-name">Mass Institute of Medical Sciences</h2>
+          <p class="hero__branch-desc">2-Year diploma programs in Nursing, OT Tech, Lab Tech, Pharmacy &amp; GDA with 100% placement assistance.</p>
+          <a href="courses.html" class="btn btn--outline btn--sm">View Courses →</a>
+        </div>
+      </div>
+
+      <div class="hero__cta-group">
+        <button class="btn btn--accent btn--lg" onclick="openRegistration()">
+          📝 Apply Now
+        </button>
+        <a href="courses.html" class="btn btn--outline btn--lg">Explore Courses</a>
+      </div>
+
+      <div style="margin-top: 28px;">
+        <div class="hero__phone-bar">
+          <a href="tel:+919025249412" class="hero__phone-link">📞 90252 49412</a>
+          <a href="tel:+919092496152" class="hero__phone-link">📞 90924 96152</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-dot"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- ═══════════════════ STATS BAR ═══════════════════ -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-bar__grid">
+        <div class="stat-item">
+          <div class="stat-item__number" data-count="8" data-suffix="+">0</div>
+          <div class="stat-item__label">Courses Offered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-count="100" data-suffix="%">0</div>
+          <div class="stat-item__label">Placement Assistance</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-count="500" data-suffix="+">0</div>
+          <div class="stat-item__label">Students Trained</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-count="2" data-suffix="">0</div>
+          <div class="stat-item__label">Branches</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WHY CHOOSE US ═══════════════════ -->
+  <section class="section section--light" id="highlights">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Why Choose Us</span>
+        <h2 class="section-title">Building Careers with <span>Quality Education</span></h2>
+        <p class="section-subtitle">Central Government approved programs with modern facilities, experienced faculty, and guaranteed placement support.</p>
+      </div>
+      <div class="highlights__grid stagger-children">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ OUR BRANCHES ═══════════════════ -->
+  <section class="section" id="branches">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Our Departments</span>
+        <h2 class="section-title">Two Paths to <span>Your Dream Career</span></h2>
+        <p class="section-subtitle">Choose from our Skill Training Foundation for hands-on vocational courses, or our Institute of Medical Sciences for healthcare diplomas.</p>
+      </div>
+      <div class="branches__grid">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CTA BANNER ═══════════════════ -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__content reveal">
+        <h2 class="cta-banner__title">Ready to Start Your Career Journey?</h2>
+        <p class="cta-banner__subtitle">Admissions are open! Join our government-approved programs and secure your future with 100% placement assistance.</p>
+        <div class="cta-banner__buttons">
+          <button class="btn btn--accent btn--lg" onclick="openRegistration()">📝 Apply Now</button>
+          <a href="tel:+919025249412" class="btn btn--outline btn--lg">📞 Call Us: 90252 49412</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <img src="images/logo.png" alt="MASS Institute Logo">
+            <span class="footer__brand-name">MASS Skill Training Foundation<br>&amp; MASS Institute of Medical Sciences</span>
+          </div>
+          <p>Central Government approved skill training and medical science diploma programs. Empowering students with job-oriented education and 100% placement assistance.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+            <a href="#" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Courses</h4>
+          <ul class="footer__links">
+            <li><a href="courses.html">Beauty Care & Aari Art</a></li>
+            <li><a href="courses.html">Catering Technology</a></li>
+            <li><a href="courses.html">Nursing Assistant</a></li>
+            <li><a href="courses.html">OT Technology</a></li>
+            <li><a href="courses.html">DMLT Lab Technician</a></li>
+            <li><a href="courses.html">Pharmacy Assistant</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__title">Contact Us</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📍</span>
+            <span class="footer__contact-text">3/351, Mariyamman Kovil Backside, South Palpannaichery, Nagapattinam – 611 003</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <span class="footer__contact-text">
+              <a href="tel:+919025249412">90252 49412</a><br>
+              <a href="tel:+919092496152">90924 96152</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 MASS Skill Training Foundation &amp; MASS Institute of Medical Sciences. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ REGISTRATION MODAL ═══════════════════ -->
+  <div class="modal-overlay" id="registration-modal">
+    <div class="modal">
+      <div class="modal__header">
+        <button class="modal__close" onclick="closeRegistration()" aria-label="Close">&times;</button>
+        <h3 class="modal__title">Register for Admission</h3>
+        <p class="modal__subtitle">Fill in your details and we'll get back to you within 24 hours.</p>
+      </div>
+      <form id="registration-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="reg-name">Full Name *</label>
+            <input class="form-input" type="text" id="reg-name" name="name" required placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-phone">Phone Number *</label>
+            <input class="form-input" type="tel" id="reg-phone" name="phone" required placeholder="Your phone number">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-email">Email Address</label>
+          <input class="form-input" type="email" id="reg-email" name="email" placeholder="Your email (optional)">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-qualification">Qualification *</label>
+          <select class="form-select" id="reg-qualification" name="qualification" required>
+            <option value="">-- Select Qualification --</option>
+            <option value="8th">8th Pass</option>
+            <option value="10th">10th Pass</option>
+            <option value="12th">12th Pass</option>
+            <option value="graduate">Graduate</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-course">Preferred Course *</label>
+          <select class="form-select" id="reg-course" name="course" required>
+            <option value="">-- Select a Course --</option>
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-message">Message (Optional)</label>
+          <textarea class="form-textarea" id="reg-message" name="message" rows="3" placeholder="Any additional information..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg" style="width:100%;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
